@@ -1,0 +1,10 @@
+{
+  "mode": "baseline",
+  "seconds": 0.01,
+  "datapack_signals": null,
+  "datapack_patterns": null,
+  "memory_adds": 0,
+  "searches": 0,
+  "errors": [],
+  "decisions": 2000
+}

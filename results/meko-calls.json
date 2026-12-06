@@ -1,0 +1,6889 @@
+[
+  {
+    "id": 3644,
+    "at": "2026-12-06T11:35:51.865260441Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 47,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19990000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 46,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3643,
+    "at": "2026-12-06T11:35:51.80901475Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 55,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19990000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 54,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3642,
+    "at": "2026-12-06T11:35:51.786243473Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 20,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19990000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "abb5c77a-bc82-44cf-bcfd-752e217a0155",
+          "03898eed-32f8-499d-aaa8-6d6777059c6e",
+          "a06182f6-76c7-4970-bd74-37395f80f45c",
+          "62a5a813-73ef-49c6-9f1c-577cfa2566c0",
+          "daf7871a-65f4-4ad4-be08-2ec9b8011195",
+          "c72ac15c-0f40-4b25-beb7-f9756a5b75f2",
+          "e4741754-db98-4245-a8d6-50a52d567148",
+          "a85138be-8717-4fa1-b41a-60103f82e7ab"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3641,
+    "at": "2026-12-06T11:35:51.721299507Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 63,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19930000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 63,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3640,
+    "at": "2026-12-06T11:35:51.667575786Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 50,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19930000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 50,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3639,
+    "at": "2026-12-06T11:35:51.646603078Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 19,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19930000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "knowledge_base_search",
+        "ms": 13,
+        "n": 0
+      },
+      {
+        "step": "conversation_search",
+        "ms": 19,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 8,
+        "ids": [
+          "d7e02f40-5373-402f-87e0-6eaeb0b9551f",
+          "727380ff-ca27-449a-8430-f101de14b6c1",
+          "1273746f-fb12-4bab-b2c1-f6143229bcfa",
+          "cb731a1e-3c3c-46d7-8052-e5d426be0c03",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3638,
+    "at": "2026-12-06T11:35:51.625263922Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 20,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19920000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3637,
+    "at": "2026-12-06T11:35:51.552230606Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 71,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19920000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 71,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3636,
+    "at": "2026-12-06T11:35:51.523429448Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 27,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19920000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "885fbd0c-018d-42a6-9d1f-5fa7691b82db",
+          "11e029d8-a5ea-49c3-8f2b-2a1645ac17c0",
+          "80262116-a072-44df-b740-6bab71f822bb",
+          "c48d3020-6e37-4c89-a35e-ec1f276e6d88",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 27,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3635,
+    "at": "2026-12-06T11:35:51.503878616Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19720000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3634,
+    "at": "2026-12-06T11:35:51.445046826Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 57,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19720000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 57,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3633,
+    "at": "2026-12-06T11:35:51.37680638Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 67,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19720000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 29,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 66,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3632,
+    "at": "2026-12-06T11:35:51.33785082Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 37,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19720000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 28,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 37,
+        "n": 8,
+        "ids": [
+          "dee5e35a-ec21-4f38-9b50-7a856e014189",
+          "f9829cce-977a-4b46-9d92-9bc1ef3be670",
+          "558c329a-87cd-40f9-afba-74709ecec545",
+          "8107ec75-7eca-430c-9ad8-05e1d8dc1671",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3631,
+    "at": "2026-12-06T11:35:51.324625373Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19710000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3630,
+    "at": "2026-12-06T11:35:51.256932346Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 66,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19710000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 66,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3629,
+    "at": "2026-12-06T11:35:51.226238846Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 27,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19710000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 22,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 8,
+        "ids": [
+          "b63d1db7-7006-44fa-88a2-4335516a56cf",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "18192030-32b2-4eef-823c-2e5220d5059e",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3628,
+    "at": "2026-12-06T11:35:51.212291311Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 13,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19680000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3627,
+    "at": "2026-12-06T11:35:51.133514473Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 75,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19680000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 28,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 40,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 74,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3626,
+    "at": "2026-12-06T11:35:51.072661588Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 59,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19680000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 59,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3625,
+    "at": "2026-12-06T11:35:51.049202616Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 22,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19680000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 8,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "e38cd084-a546-4ed9-b8e9-2dd032f7d0df",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "002e5fe3-60c7-42d6-a707-badd8d06cc0b",
+          "b0e86652-6795-4d32-8060-60b27bff2f4c",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "5f731637-821f-4482-aedc-0e19204abbb7"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3624,
+    "at": "2026-12-06T11:35:51.035788215Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19660000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3623,
+    "at": "2026-12-06T11:35:50.978364033Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 56,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19660000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 32,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 55,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3622,
+    "at": "2026-12-06T11:35:50.957026228Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 20,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19660000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 8,
+        "ids": [
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "18192030-32b2-4eef-823c-2e5220d5059e",
+          "4626232f-0112-4182-8e9d-18841c90352f"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 19,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3621,
+    "at": "2026-12-06T11:35:50.9089128Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 46,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19600000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 46,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3620,
+    "at": "2026-12-06T11:35:50.849826974Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 58,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19600000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 21,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 57,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3619,
+    "at": "2026-12-06T11:35:50.819782865Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 29,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19600000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 25,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 28,
+        "n": 8,
+        "ids": [
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "817e4ab3-45ae-42d8-9263-0146c35df214",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3618,
+    "at": "2026-12-06T11:35:50.806766398Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19550000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3617,
+    "at": "2026-12-06T11:35:50.731809038Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 73,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19550000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 73,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3616,
+    "at": "2026-12-06T11:35:50.668285875Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 62,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19550000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 29,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 62,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3615,
+    "at": "2026-12-06T11:35:50.643398215Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 21,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19550000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "7bba9039-b32a-4592-a9a3-737c17e5eb4f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3614,
+    "at": "2026-12-06T11:35:50.634629592Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19510000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3613,
+    "at": "2026-12-06T11:35:50.5417817Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 91,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19510000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 6,
+        "ids": [
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 91,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3612,
+    "at": "2026-12-06T11:35:50.507304454Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 33,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19510000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 9,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 24,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 33,
+        "n": 8,
+        "ids": [
+          "6e490ad7-3c63-4d47-88ce-17e5a88ddc5a",
+          "47f7171d-c3f8-4f9e-ac80-62f4234dd8ec",
+          "86371c4b-5cf9-4a6b-a420-06744d7b60ed",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3611,
+    "at": "2026-12-06T11:35:50.494964173Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19460000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3610,
+    "at": "2026-12-06T11:35:50.440507223Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 53,
+    "memory_n": 1,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19460000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 1,
+        "ids": [
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 53,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3609,
+    "at": "2026-12-06T11:35:50.41053539Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 28,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19460000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 10,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 28,
+        "n": 8,
+        "ids": [
+          "1fff8f79-ec5d-4684-9cab-30c621a93b45",
+          "9b489019-5430-4d26-b19c-e8cdfdce54fb",
+          "9cb5cb27-1e35-4732-972c-88dd42b0d5bd",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "1050018d-84c6-4fa6-b189-973a6320bd13",
+          "df16c630-6da3-4fed-b275-36b95ab8ae34",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 28,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3608,
+    "at": "2026-12-06T11:35:50.356414579Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19440000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3607,
+    "at": "2026-12-06T11:35:50.30595089Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 49,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19440000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 49,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3606,
+    "at": "2026-12-06T11:35:50.26639496Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 38,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19440000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "knowledge_base_search",
+        "ms": 14,
+        "n": 0
+      },
+      {
+        "step": "conversation_search",
+        "ms": 25,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 38,
+        "n": 8,
+        "ids": [
+          "3e2e429e-6123-4e1d-ac27-5e730438d294",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "d93e4fcc-4b5c-4dd9-8ec4-010cccda0f9f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3605,
+    "at": "2026-12-06T11:35:50.255104751Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 10,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19310000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3604,
+    "at": "2026-12-06T11:35:50.198668561Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 55,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19310000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 55,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3603,
+    "at": "2026-12-06T11:35:50.140977868Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 56,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19310000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 5,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 56,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3602,
+    "at": "2026-12-06T11:35:50.11431867Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 22,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19310000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 8,
+        "ids": [
+          "4e285e0f-c9bc-481f-9fd0-0dd779a3b7d5",
+          "95a3b5d6-22ce-4956-b697-34e41b771674",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3601,
+    "at": "2026-12-06T11:35:50.101936256Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19290000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3600,
+    "at": "2026-12-06T11:35:50.049741869Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 51,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19290000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 23,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 50,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3599,
+    "at": "2026-12-06T11:35:50.026395972Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 22,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19290000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 8,
+        "ids": [
+          "ddb721be-4f8d-465e-b025-a65ceaf7bbca",
+          "de9248eb-1e58-4312-967f-c0c35c3e93d6",
+          "95e609e7-9573-4611-8851-33da40439025",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3598,
+    "at": "2026-12-06T11:35:49.971601685Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 53,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19240000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 53,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3597,
+    "at": "2026-12-06T11:35:49.907754366Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 62,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19240000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 16,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 62,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3596,
+    "at": "2026-12-06T11:35:49.889679014Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19240000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 15,
+        "n": 8,
+        "ids": [
+          "2e2d2fef-4f83-4961-bf08-b0c827ec8cc2",
+          "b6f0fb3e-d240-4b67-9a49-7a22df9e72e6",
+          "4ac3ef4f-f1cc-4c56-9677-f7d5203de800",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "0c333911-d903-43c8-a300-91bf1df61abe"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3595,
+    "at": "2026-12-06T11:35:49.877697734Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19220000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3594,
+    "at": "2026-12-06T11:35:49.81542194Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 61,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19220000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 60,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3593,
+    "at": "2026-12-06T11:35:49.779572354Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 34,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19220000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 23,
+        "n": 8,
+        "ids": [
+          "0b3bb0e3-072d-4b01-a77f-1bd07d1a6724",
+          "ee26fa91-f84c-4727-9271-e5ed6f6fc1ea",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "0c333911-d903-43c8-a300-91bf1df61abe"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 34,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3592,
+    "at": "2026-12-06T11:35:49.733451802Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 45,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19210000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 44,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3591,
+    "at": "2026-12-06T11:35:49.670920454Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 61,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19210000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 32,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 61,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3590,
+    "at": "2026-12-06T11:35:49.641386123Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 24,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19210000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 20,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "affe5973-e749-42e4-8b3d-c2a4ef36589c",
+          "377468eb-4ad9-4c16-a16b-9b5fdc536cc0",
+          "12023c43-8bd9-4133-860b-e4f58a2a79d1",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3589,
+    "at": "2026-12-06T11:35:49.6293731Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19190000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3588,
+    "at": "2026-12-06T11:35:49.568537631Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 59,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19190000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 15,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 59,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3587,
+    "at": "2026-12-06T11:35:49.530338426Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 37,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19190000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 36,
+        "n": 8,
+        "ids": [
+          "c66b62f7-7625-49e2-91ab-9e9c1b6b45fb",
+          "24e88c2b-f559-4405-b3f9-b50e52740070",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "c25d40be-0d16-442c-88a7-1319bfdc3cc3",
+          "f9829cce-977a-4b46-9d92-9bc1ef3be670",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "20b898a1-7a51-4ea1-8c42-d75c32c7fa36"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 36,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3586,
+    "at": "2026-12-06T11:35:49.511520132Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19170000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3585,
+    "at": "2026-12-06T11:35:49.468784657Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 41,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19170000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 16,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 41,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3584,
+    "at": "2026-12-06T11:35:49.405026879Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 62,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19170000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 62,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3583,
+    "at": "2026-12-06T11:35:49.378054634Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 26,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19170000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 8,
+        "ids": [
+          "facafbc2-3f4c-4dc0-b426-90e662eb2f94",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "86371c4b-5cf9-4a6b-a420-06744d7b60ed",
+          "4626232f-0112-4182-8e9d-18841c90352f"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3582,
+    "at": "2026-12-06T11:35:49.368403958Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 8,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19050000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3581,
+    "at": "2026-12-06T11:35:49.302849029Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 64,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt19050000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 23,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 64,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3580,
+    "at": "2026-12-06T11:35:49.27948725Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 22,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt19050000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 8,
+        "ids": [
+          "7427306e-ca02-4a5e-bc0e-cae853f90a5e",
+          "16ead2e8-1728-4b75-827b-8a4200603f73",
+          "07e9c918-f7ff-4bad-8b5c-06d066324e5c",
+          "ca5ab572-7eca-4427-9f11-eed90b85bfe7",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "0c333911-d903-43c8-a300-91bf1df61abe"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3579,
+    "at": "2026-12-06T11:35:49.270719876Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18940000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3578,
+    "at": "2026-12-06T11:35:49.217231707Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18940000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 19,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3577,
+    "at": "2026-12-06T11:35:49.196035013Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 19,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18940000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 15,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 8,
+        "ids": [
+          "829faac1-91fe-487a-8da0-bcf2dd483529",
+          "95dfef74-89fb-46d1-98be-70def80c4e90",
+          "81303a14-7402-456d-b3b9-05359b86733d",
+          "71885168-4ad9-46e3-a2eb-db50278ee770",
+          "e31eaea9-36fb-4b72-a0fa-d038a5a698c9",
+          "396fe868-d601-4344-98eb-5c8458d441d5",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3576,
+    "at": "2026-12-06T11:35:49.180034465Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 15,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18910000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3575,
+    "at": "2026-12-06T11:35:49.108481582Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 70,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18910000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 8,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 70,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3574,
+    "at": "2026-12-06T11:35:49.081122884Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 26,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18910000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 26,
+        "n": 8,
+        "ids": [
+          "c3496572-f2df-4955-922a-fc824e630e99",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "217c275c-a420-4645-8aae-1267384d96df",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "18192030-32b2-4eef-823c-2e5220d5059e"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3573,
+    "at": "2026-12-06T11:35:49.028162239Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 47,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18690000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 46,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3572,
+    "at": "2026-12-06T11:35:48.972149627Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 55,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18690000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 54,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3571,
+    "at": "2026-12-06T11:35:48.944990213Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 26,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18690000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "knowledge_base_search",
+        "ms": 18,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 8,
+        "ids": [
+          "49f191ca-cecb-47d7-813f-a83c6fceb50f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "217c275c-a420-4645-8aae-1267384d96df",
+          "b0e86652-6795-4d32-8060-60b27bff2f4c",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      },
+      {
+        "step": "conversation_search",
+        "ms": 26,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3570,
+    "at": "2026-12-06T11:35:48.93397673Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18660000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3569,
+    "at": "2026-12-06T11:35:48.853604997Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 78,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18660000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 5,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 39,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 78,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3568,
+    "at": "2026-12-06T11:35:48.822026864Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 30,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18660000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 8,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 30,
+        "n": 8,
+        "ids": [
+          "002e5fe3-60c7-42d6-a707-badd8d06cc0b",
+          "c25d40be-0d16-442c-88a7-1319bfdc3cc3",
+          "2d1c7b64-e8fe-4bb9-8144-0a1c57671898",
+          "cc31a5c2-2e23-4476-bfbd-ce6363e7f223",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3567,
+    "at": "2026-12-06T11:35:48.76647401Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 54,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18650000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 54,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3566,
+    "at": "2026-12-06T11:35:48.717137699Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 48,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18650000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 48,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3565,
+    "at": "2026-12-06T11:35:48.687087794Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 28,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18650000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 8,
+        "ids": [
+          "9e1bbb44-ce5c-4906-a871-5b941f3d8dce",
+          "1e6c8267-d49c-4769-bb17-2bcf1a27bdf5",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 28,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3564,
+    "at": "2026-12-06T11:35:48.630149388Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 55,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18610000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 55,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3563,
+    "at": "2026-12-06T11:35:48.565806386Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 63,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18610000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 62,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3562,
+    "at": "2026-12-06T11:35:48.538331432Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 26,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18610000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 10,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "9e6feb96-137c-4e6b-b6e1-fc730a1ceb64",
+          "544ee199-f785-4d73-838f-8813cec8f585",
+          "9989fd71-25fe-431a-8d35-91e271865ccb",
+          "809b0509-0eee-437b-90bb-6fcf4fe43b01",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 26,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3561,
+    "at": "2026-12-06T11:35:48.527434308Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 10,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18600000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3560,
+    "at": "2026-12-06T11:35:48.479238365Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 47,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18600000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 46,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3559,
+    "at": "2026-12-06T11:35:48.461759982Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 16,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18600000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 15,
+        "n": 8,
+        "ids": [
+          "2e76d9b9-c2d2-46d7-a495-d2c1811837ae",
+          "8b762999-82ae-4ed9-965c-cd8eb0f28da3",
+          "d2ce422d-fba2-44e5-b598-52107b8257ec",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "1050018d-84c6-4fa6-b189-973a6320bd13",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3558,
+    "at": "2026-12-06T11:35:48.451957196Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 9,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18520000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3557,
+    "at": "2026-12-06T11:35:48.390326988Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 60,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18520000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 23,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 60,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3556,
+    "at": "2026-12-06T11:35:48.361198339Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 28,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18520000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 9,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 17,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 8,
+        "ids": [
+          "6e696840-4e09-4ce7-a434-2adf15c3b4bf",
+          "0ea40814-b1e4-4673-a2a9-ef88b058eb3d",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3555,
+    "at": "2026-12-06T11:35:48.341633473Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18340000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3554,
+    "at": "2026-12-06T11:35:48.287694321Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 53,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18340000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 13,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3553,
+    "at": "2026-12-06T11:35:48.229427369Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 57,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18340000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 57,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3552,
+    "at": "2026-12-06T11:35:48.199120446Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 25,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18340000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 5,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "18192030-32b2-4eef-823c-2e5220d5059e"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 25,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3551,
+    "at": "2026-12-06T11:35:48.145808112Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18280000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3550,
+    "at": "2026-12-06T11:35:48.093217599Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 51,
+    "memory_n": 0,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18280000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 9,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 26,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 51,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3549,
+    "at": "2026-12-06T11:35:48.070142729Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 22,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18280000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 8,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "217c275c-a420-4645-8aae-1267384d96df",
+          "20b898a1-7a51-4ea1-8c42-d75c32c7fa36",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3548,
+    "at": "2026-12-06T11:35:47.990431888Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 78,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18200000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 33,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 78,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3547,
+    "at": "2026-12-06T11:35:47.941337912Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 48,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18200000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 47,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3546,
+    "at": "2026-12-06T11:35:47.921868501Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18200000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 14,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 8,
+        "ids": [
+          "f43ad549-6678-4ecc-b691-0a2bf9191491",
+          "c66b62f7-7625-49e2-91ab-9e9c1b6b45fb",
+          "da473f6c-ccb0-497c-b269-3a709503cd54",
+          "20a4145c-7686-43c8-94da-0eaca37abf0b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3545,
+    "at": "2026-12-06T11:35:47.903805976Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18160000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3544,
+    "at": "2026-12-06T11:35:47.838608013Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 64,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18160000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 63,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3543,
+    "at": "2026-12-06T11:35:47.819599844Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18160000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 14,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "c3496572-f2df-4955-922a-fc824e630e99",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "217c275c-a420-4645-8aae-1267384d96df",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "18192030-32b2-4eef-823c-2e5220d5059e"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3542,
+    "at": "2026-12-06T11:35:47.806820405Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18080000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3541,
+    "at": "2026-12-06T11:35:47.753502412Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18080000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 32,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3540,
+    "at": "2026-12-06T11:35:47.687507906Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 65,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18080000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 29,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 64,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3539,
+    "at": "2026-12-06T11:35:47.667566242Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18080000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 17,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 8,
+        "ids": [
+          "95a3b5d6-22ce-4956-b697-34e41b771674",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "df16c630-6da3-4fed-b275-36b95ab8ae34"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3538,
+    "at": "2026-12-06T11:35:47.65424402Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18020000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3537,
+    "at": "2026-12-06T11:35:47.588101431Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 64,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18020000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 26,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 64,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3536,
+    "at": "2026-12-06T11:35:47.541991235Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 45,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt18020000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 44,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3535,
+    "at": "2026-12-06T11:35:47.515472219Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 25,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt18020000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 8,
+        "ids": [
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "817e4ab3-45ae-42d8-9263-0146c35df214",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      },
+      {
+        "step": "conversation_search",
+        "ms": 25,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3534,
+    "at": "2026-12-06T11:35:47.498788826Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 15,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17960000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3533,
+    "at": "2026-12-06T11:35:47.428355453Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 69,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17960000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 26,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 69,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3532,
+    "at": "2026-12-06T11:35:47.377769367Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 49,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17960000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 5,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 49,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3531,
+    "at": "2026-12-06T11:35:47.355593515Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 21,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17960000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 5,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "71885168-4ad9-46e3-a2eb-db50278ee770",
+          "829faac1-91fe-487a-8da0-bcf2dd483529",
+          "95dfef74-89fb-46d1-98be-70def80c4e90",
+          "81303a14-7402-456d-b3b9-05359b86733d",
+          "396fe868-d601-4344-98eb-5c8458d441d5",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3530,
+    "at": "2026-12-06T11:35:47.346438349Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 8,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17890000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3529,
+    "at": "2026-12-06T11:35:47.277925563Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 67,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17890000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 34,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 66,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3528,
+    "at": "2026-12-06T11:35:47.253779779Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 23,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17890000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 8,
+        "ids": [
+          "26e1d1ba-f6ae-4f70-bdaf-ab7e49f684dc",
+          "73e56709-443b-41d4-98cd-53d01b23824d",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "b0e86652-6795-4d32-8060-60b27bff2f4c"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3527,
+    "at": "2026-12-06T11:35:47.232866003Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 20,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17850000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3526,
+    "at": "2026-12-06T11:35:47.159692759Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 72,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17850000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 35,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 71,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3525,
+    "at": "2026-12-06T11:35:47.13859853Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17850000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 14,
+        "n": 8,
+        "ids": [
+          "dfde4cc8-60ae-4274-ac07-2147634575a0",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "86371c4b-5cf9-4a6b-a420-06744d7b60ed",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "737e7722-a23a-47b1-aed6-ef593c6ae01b"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 18,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3524,
+    "at": "2026-12-06T11:35:47.084666509Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17830000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 21,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3523,
+    "at": "2026-12-06T11:35:47.02726747Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 56,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17830000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 56,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3522,
+    "at": "2026-12-06T11:35:47.008923386Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17830000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 16,
+        "n": 8,
+        "ids": [
+          "b63d1db7-7006-44fa-88a2-4335516a56cf",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "18192030-32b2-4eef-823c-2e5220d5059e",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 17,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3521,
+    "at": "2026-12-06T11:35:46.99090962Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17670000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3520,
+    "at": "2026-12-06T11:35:46.940385439Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 49,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17670000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 49,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3519,
+    "at": "2026-12-06T11:35:46.864537381Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 74,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17670000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 8,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 32,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 74,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3518,
+    "at": "2026-12-06T11:35:46.845767391Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17670000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "c66b62f7-7625-49e2-91ab-9e9c1b6b45fb",
+          "da473f6c-ccb0-497c-b269-3a709503cd54",
+          "20a4145c-7686-43c8-94da-0eaca37abf0b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "4626232f-0112-4182-8e9d-18841c90352f"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3517,
+    "at": "2026-12-06T11:35:46.792338881Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17580000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3516,
+    "at": "2026-12-06T11:35:46.73302403Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 58,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17580000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 31,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 58,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3515,
+    "at": "2026-12-06T11:35:46.712457295Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 19,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17580000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 14,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 8,
+        "ids": [
+          "56f4fbf9-acfc-4c61-96c5-65b378826db8",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "18192030-32b2-4eef-823c-2e5220d5059e"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3514,
+    "at": "2026-12-06T11:35:46.697817008Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 13,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17550000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3513,
+    "at": "2026-12-06T11:35:46.625462597Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 69,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17550000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 68,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3512,
+    "at": "2026-12-06T11:35:46.599216277Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 25,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17550000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 10,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 23,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "ddb721be-4f8d-465e-b025-a65ceaf7bbca",
+          "de9248eb-1e58-4312-967f-c0c35c3e93d6",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "4626232f-0112-4182-8e9d-18841c90352f"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3511,
+    "at": "2026-12-06T11:35:46.545710656Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 0,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17540000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3510,
+    "at": "2026-12-06T11:35:46.504382535Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 40,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17540000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 39,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3509,
+    "at": "2026-12-06T11:35:46.47076689Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 32,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17540000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "knowledge_base_search",
+        "ms": 18,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "affe5973-e749-42e4-8b3d-c2a4ef36589c",
+          "377468eb-4ad9-4c16-a16b-9b5fdc536cc0",
+          "12023c43-8bd9-4133-860b-e4f58a2a79d1",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424"
+        ]
+      },
+      {
+        "step": "conversation_search",
+        "ms": 32,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3508,
+    "at": "2026-12-06T11:35:46.456596834Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 13,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17520000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3507,
+    "at": "2026-12-06T11:35:46.405959568Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 49,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17520000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 49,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3506,
+    "at": "2026-12-06T11:35:46.34668901Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 58,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17520000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 58,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3505,
+    "at": "2026-12-06T11:35:46.321113088Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 24,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17520000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 13,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "002e5fe3-60c7-42d6-a707-badd8d06cc0b",
+          "2d1c7b64-e8fe-4bb9-8144-0a1c57671898",
+          "cc31a5c2-2e23-4476-bfbd-ce6363e7f223",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3504,
+    "at": "2026-12-06T11:35:46.307972921Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17430000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3503,
+    "at": "2026-12-06T11:35:46.251550365Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 55,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17430000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 13,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 55,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3502,
+    "at": "2026-12-06T11:35:46.233147115Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17430000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 14,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "885fbd0c-018d-42a6-9d1f-5fa7691b82db",
+          "11e029d8-a5ea-49c3-8f2b-2a1645ac17c0",
+          "80262116-a072-44df-b740-6bab71f822bb",
+          "c48d3020-6e37-4c89-a35e-ec1f276e6d88",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3501,
+    "at": "2026-12-06T11:35:46.221597108Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 10,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17420000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3500,
+    "at": "2026-12-06T11:35:46.16713091Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 53,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17420000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3499,
+    "at": "2026-12-06T11:35:46.145964995Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 20,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17420000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "217c275c-a420-4645-8aae-1267384d96df",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 19,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3498,
+    "at": "2026-12-06T11:35:46.070754206Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 74,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17340000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 33,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 73,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3497,
+    "at": "2026-12-06T11:35:46.018798858Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 51,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17340000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 16,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 50,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3496,
+    "at": "2026-12-06T11:35:45.999993017Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17340000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 14,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "817e4ab3-45ae-42d8-9263-0146c35df214",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3495,
+    "at": "2026-12-06T11:35:45.991415557Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17320000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3494,
+    "at": "2026-12-06T11:35:45.945480937Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 45,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17320000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 44,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3493,
+    "at": "2026-12-06T11:35:45.925903494Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17320000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 10,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 8,
+        "ids": [
+          "3c720fb8-c4c0-4d8a-89e7-1f0a39a72e55",
+          "87b9497d-d070-482a-9438-7186aaca434d",
+          "185ced19-333b-480b-9d10-75cd95edb28d",
+          "e037966d-1b6f-4a90-bc67-032fd469219d",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "217c275c-a420-4645-8aae-1267384d96df"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3492,
+    "at": "2026-12-06T11:35:45.911972676Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17170000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3491,
+    "at": "2026-12-06T11:35:45.850325507Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 60,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17170000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 23,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 60,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3490,
+    "at": "2026-12-06T11:35:45.791397432Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 58,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17170000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 21,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 57,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3489,
+    "at": "2026-12-06T11:35:45.755007452Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 35,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17170000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 19,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 24,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 35,
+        "n": 8,
+        "ids": [
+          "a977fdda-afaf-4b78-a5cf-53f72b371751",
+          "03898eed-32f8-499d-aaa8-6d6777059c6e",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "0c333911-d903-43c8-a300-91bf1df61abe",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6",
+          "4626232f-0112-4182-8e9d-18841c90352f"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3488,
+    "at": "2026-12-06T11:35:45.736043935Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17120000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3487,
+    "at": "2026-12-06T11:35:45.681025543Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 52,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17120000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 12,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 19,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 52,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3486,
+    "at": "2026-12-06T11:35:45.656000231Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 23,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17120000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 9,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 13,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "85cc1b96-eaca-4d3a-b681-1a566a92397f",
+          "73866de9-4a1d-4a12-800a-413babcf7172",
+          "b9e37c6a-6523-4d59-96f8-2d1f2216a612",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3485,
+    "at": "2026-12-06T11:35:45.646108415Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 8,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17100000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3484,
+    "at": "2026-12-06T11:35:45.585059308Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 56,
+    "memory_n": 0,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17100000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 31,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 56,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3483,
+    "at": "2026-12-06T11:35:45.55749362Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17100000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "510cb37f-8085-4f9d-a109-930b13a0ca5b",
+          "063be90c-24a4-4101-962f-dc6d21e81249",
+          "4be43793-daed-4827-ac2b-eb96030282a7",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "1050018d-84c6-4fa6-b189-973a6320bd13",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3482,
+    "at": "2026-12-06T11:35:45.542422828Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17010000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3481,
+    "at": "2026-12-06T11:35:45.478331135Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 63,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt17010000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 15,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 62,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3480,
+    "at": "2026-12-06T11:35:45.45973567Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 17,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt17010000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 14,
+        "n": 8,
+        "ids": [
+          "73e56709-443b-41d4-98cd-53d01b23824d",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "b0e86652-6795-4d32-8060-60b27bff2f4c",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "76060cde-9abc-4be9-a46f-31de97927ec4"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 17,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3479,
+    "at": "2026-12-06T11:35:45.444975162Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 13,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16980000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3478,
+    "at": "2026-12-06T11:35:45.392932064Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 50,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16980000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 9,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 31,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 49,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3477,
+    "at": "2026-12-06T11:35:45.365474255Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 26,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16980000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 11,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 23,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 26,
+        "n": 8,
+        "ids": [
+          "47f7171d-c3f8-4f9e-ac80-62f4234dd8ec",
+          "86371c4b-5cf9-4a6b-a420-06744d7b60ed",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "cd0d5e41-b554-4777-b493-fda7371bb1f5",
+          "fdea8f11-f078-41c5-94b6-fc50648cfd3b",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3476,
+    "at": "2026-12-06T11:35:45.345500029Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 19,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16920000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3475,
+    "at": "2026-12-06T11:35:45.277395111Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 67,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16920000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 66,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3474,
+    "at": "2026-12-06T11:35:45.254774953Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 21,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16920000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 18,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 8,
+        "ids": [
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "18192030-32b2-4eef-823c-2e5220d5059e"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3473,
+    "at": "2026-12-06T11:35:45.228392593Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 25,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16750000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3472,
+    "at": "2026-12-06T11:35:45.180501596Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 46,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16750000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 46,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3471,
+    "at": "2026-12-06T11:35:45.153840382Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 24,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16750000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 13,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 21,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 8,
+        "ids": [
+          "d7e02f40-5373-402f-87e0-6eaeb0b9551f",
+          "727380ff-ca27-449a-8430-f101de14b6c1",
+          "1273746f-fb12-4bab-b2c1-f6143229bcfa",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "76060cde-9abc-4be9-a46f-31de97927ec4",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "4626232f-0112-4182-8e9d-18841c90352f"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3470,
+    "at": "2026-12-06T11:35:45.139469533Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 13,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16730000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3469,
+    "at": "2026-12-06T11:35:45.082230424Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 56,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16730000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 27,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 56,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3468,
+    "at": "2026-12-06T11:35:45.034125993Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 47,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16730000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 24,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 46,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3467,
+    "at": "2026-12-06T11:35:45.016569986Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 16,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16730000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 3,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 13,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 16,
+        "n": 8,
+        "ids": [
+          "2e6ed79f-4c31-4c14-b7e5-4541d85d7381",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3466,
+    "at": "2026-12-06T11:35:45.009993604Z",
+    "tool": "memory_add",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 5,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16700000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3465,
+    "at": "2026-12-06T11:35:45.00096337Z",
+    "tool": "memory_add",
+    "agent_id": "FlowAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 8,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16700000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3464,
+    "at": "2026-12-06T11:35:44.992207457Z",
+    "tool": "memory_add",
+    "agent_id": "FlowAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16700000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3463,
+    "at": "2026-12-06T11:35:44.968812913Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 22,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16700000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 22,
+        "n": 8,
+        "ids": [
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "5fa0febd-6a45-4937-9366-63163f2a0730",
+          "4c3adc72-1766-4172-a824-b0701364049c",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3462,
+    "at": "2026-12-06T11:35:44.955351648Z",
+    "tool": "memory_add",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 12,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16600000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3461,
+    "at": "2026-12-06T11:35:44.934904346Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 19,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16600000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3460,
+    "at": "2026-12-06T11:35:44.879623893Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 54,
+    "memory_n": 6,
+    "kb_n": 2,
+    "conversation_n": 0,
+    "conversation_id": "evt16600000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 54,
+        "n": 2
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3459,
+    "at": "2026-12-06T11:35:44.824433369Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 54,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16600000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 28,
+        "n": 6,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "9da4b217-37b9-4935-8fa3-492004f22475"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 53,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3458,
+    "at": "2026-12-06T11:35:44.797541524Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 25,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16600000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 25,
+        "n": 8,
+        "ids": [
+          "31408ebb-64bf-44ca-9815-419aeb95e94a",
+          "4c3adc72-1766-4172-a824-b0701364049c",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc"
+        ]
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3457,
+    "at": "2026-12-06T11:35:44.787407053Z",
+    "tool": "memory_add",
+    "agent_id": "ProbeAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 9,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16550000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3456,
+    "at": "2026-12-06T11:35:44.735173433Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 51,
+    "memory_n": 6,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16550000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 6,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 15,
+        "n": 6,
+        "ids": [
+          "9da4b217-37b9-4935-8fa3-492004f22475",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 51,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3455,
+    "at": "2026-12-06T11:35:44.704600242Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 29,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16550000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "knowledge_base_search",
+        "ms": 17,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 26,
+        "n": 8,
+        "ids": [
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6",
+          "1050018d-84c6-4fa6-b189-973a6320bd13"
+        ]
+      },
+      {
+        "step": "conversation_search",
+        "ms": 29,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3454,
+    "at": "2026-12-06T11:35:44.692500734Z",
+    "tool": "memory_add",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 11,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3453,
+    "at": "2026-12-06T11:35:44.683730787Z",
+    "tool": "memory_add",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3452,
+    "at": "2026-12-06T11:35:44.672300468Z",
+    "tool": "memory_add",
+    "agent_id": "ProbeAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 10,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3451,
+    "at": "2026-12-06T11:35:44.60748752Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 63,
+    "memory_n": 5,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 20,
+        "n": 5,
+        "ids": [
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 63,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3450,
+    "at": "2026-12-06T11:35:44.551627047Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 54,
+    "memory_n": 5,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 28,
+        "n": 5,
+        "ids": [
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 54,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3449,
+    "at": "2026-12-06T11:35:44.491559909Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 59,
+    "memory_n": 5,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 7,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 37,
+        "n": 5,
+        "ids": [
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 58,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3448,
+    "at": "2026-12-06T11:35:44.471458476Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 19,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16530000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 9,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 17,
+        "n": 8,
+        "ids": [
+          "4c3adc72-1766-4172-a824-b0701364049c",
+          "71885168-4ad9-46e3-a2eb-db50278ee770",
+          "df2075b9-cf32-4dd9-8513-a5c0e98475c6",
+          "73e56709-443b-41d4-98cd-53d01b23824d",
+          "7427306e-ca02-4a5e-bc0e-cae853f90a5e",
+          "95a3b5d6-22ce-4956-b697-34e41b771674",
+          "f953beb7-b467-4ca7-a99a-143463ddd051",
+          "aa12e11a-62f9-42a7-bb85-8e99569556b6"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 18,
+        "n": 0
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3447,
+    "at": "2026-12-06T11:35:44.462981395Z",
+    "tool": "memory_add",
+    "agent_id": "AuthorityAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 7,
+    "memory_n": 0,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16510000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [],
+    "read_only": false
+  },
+  {
+    "id": 3446,
+    "at": "2026-12-06T11:35:44.404845779Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 57,
+    "memory_n": 5,
+    "kb_n": 1,
+    "conversation_n": 0,
+    "conversation_id": "evt16510000000000000000000000000",
+    "datapack_id": "a15616d4-e620-490f-b250-7bf95b3dd4c7",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 2,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 36,
+        "n": 5,
+        "ids": [
+          "08b9ebc9-7bce-4f6f-97d4-c1c55184af82",
+          "628cb8f6-ec10-4baf-842b-57b8934a03dd",
+          "5fbbc61d-1785-4837-bb66-e581f074cb73",
+          "4ddfce68-bcdc-4131-9a33-56c117ddb974",
+          "7a79ad54-dac6-4c0f-a4ce-f523584cce41"
+        ]
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 56,
+        "n": 1
+      }
+    ],
+    "read_only": true
+  },
+  {
+    "id": 3445,
+    "at": "2026-12-06T11:35:44.384870811Z",
+    "tool": "context_search",
+    "agent_id": "DeciderAgent",
+    "ok": true,
+    "error_code": "",
+    "ms": 18,
+    "memory_n": 8,
+    "kb_n": 0,
+    "conversation_n": 0,
+    "conversation_id": "evt16510000000000000000000000000",
+    "datapack_id": "a90ead19-352c-4b2d-bf2d-da7e8c817994",
+    "steps": [
+      {
+        "step": "conversation_search",
+        "ms": 4,
+        "n": 0
+      },
+      {
+        "step": "knowledge_base_search",
+        "ms": 16,
+        "n": 0
+      },
+      {
+        "step": "memory_search",
+        "ms": 18,
+        "n": 8,
+        "ids": [
+          "65cd47c3-94e2-4e9c-a8dc-6ad77f7b407b",
+          "4626232f-0112-4182-8e9d-18841c90352f",
+          "c9e83581-5821-4c63-81f6-4e4c19bbd424",
+          "54fbddac-e370-435f-9c9f-e3773d7cd6bc",
+          "accea8d4-a2fa-47a6-9a5e-87b3db0154ef",
+          "251d8a54-2ef0-4693-8ccf-68e7f875a80f",
+          "fc49bac1-2326-4c02-8fc1-607d4d65b027",
+          "fa9ab297-01f0-4e6f-9f34-ca3db753f3e6"
+        ]
+      }
+    ],
+    "read_only": true
+  }
+]
